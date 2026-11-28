@@ -21,7 +21,7 @@
                 "open_issues": 26,
                 "owner": "Unity-Technologies",
                 "repo": "ml-agents",
-                "stars": 19904,
+                "stars": 19911,
                 "topics": [
                   "deep-learning",
                   "deep-reinforcement-learning",
@@ -50,7 +50,7 @@
                 "open_issues": 104,
                 "owner": "google-deepmind",
                 "repo": "open_spiel",
-                "stars": 5618,
+                "stars": 5625,
                 "topics": [
                   "cpp",
                   "games",
@@ -77,7 +77,7 @@
                 "open_issues": 76,
                 "owner": "suragnair",
                 "repo": "alpha-zero-general",
-                "stars": 4531,
+                "stars": 4532,
                 "topics": [
                   "alpha-zero",
                   "alphago",
@@ -163,7 +163,7 @@
                 "open_issues": 34,
                 "owner": "dickreuter",
                 "repo": "Poker",
-                "stars": 2500,
+                "stars": 2501,
                 "topics": [
                   "artificial-intelligence",
                   "poker",
@@ -209,7 +209,7 @@
                 "open_issues": 21,
                 "owner": "ishikota",
                 "repo": "PyPokerEngine",
-                "stars": 724,
+                "stars": 726,
                 "topics": [
                   "ai-poker-game",
                   "poker-engine",
@@ -287,7 +287,7 @@
                 "open_issues": 35,
                 "owner": "kwai",
                 "repo": "DouZero",
-                "stars": 4707,
+                "stars": 4705,
                 "topics": [
                   "doudizhu",
                   "game-ai",
@@ -843,7 +843,7 @@
                 "open_issues": 35,
                 "owner": "kwai",
                 "repo": "DouZero",
-                "stars": 4707,
+                "stars": 4705,
                 "topics": [
                   "doudizhu",
                   "game-ai",
@@ -927,7 +927,7 @@
             "id": 80825974,
             "language": "JavaScript",
             "license": "MIT",
-            "last_commit": "2026-11-27T18:11:41Z",
+            "last_commit": "2026-11-28T18:10:47Z",
             "open_issues": 4,
             "owner": "tigerneil",
             "repo": "awesome-deep-rl",
@@ -983,7 +983,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-27T20:20:21.830Z",
+    "last_updated": "2026-11-28T19:09:09.945Z",
     "original_repository_info": {
       "archived": false,
       "description": "Awesome Game AI materials of Multi-Agent Reinforcement Learning",
