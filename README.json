@@ -21,7 +21,7 @@
                 "open_issues": 26,
                 "owner": "Unity-Technologies",
                 "repo": "ml-agents",
-                "stars": 19920,
+                "stars": 19924,
                 "topics": [
                   "deep-learning",
                   "deep-reinforcement-learning",
@@ -47,10 +47,10 @@
                 "language": "Python",
                 "license": "Apache-2.0",
                 "last_commit": "2026-11-14T03:57:21Z",
-                "open_issues": 107,
+                "open_issues": 108,
                 "owner": "google-deepmind",
                 "repo": "open_spiel",
-                "stars": 5629,
+                "stars": 5631,
                 "topics": [
                   "cpp",
                   "games",
@@ -77,7 +77,7 @@
                 "open_issues": 76,
                 "owner": "suragnair",
                 "repo": "alpha-zero-general",
-                "stars": 4534,
+                "stars": 4535,
                 "topics": [
                   "alpha-zero",
                   "alphago",
@@ -163,7 +163,7 @@
                 "open_issues": 34,
                 "owner": "dickreuter",
                 "repo": "Poker",
-                "stars": 2503,
+                "stars": 2504,
                 "topics": [
                   "artificial-intelligence",
                   "poker",
@@ -188,7 +188,7 @@
                 "open_issues": 14,
                 "owner": "lifrordi",
                 "repo": "DeepStack-Leduc",
-                "stars": 951,
+                "stars": 952,
                 "topics": []
               },
               "first_seen": "2026-08-28T21:32:00.129Z"
@@ -209,7 +209,7 @@
                 "open_issues": 21,
                 "owner": "ishikota",
                 "repo": "PyPokerEngine",
-                "stars": 726,
+                "stars": 727,
                 "topics": [
                   "ai-poker-game",
                   "poker-engine",
@@ -287,7 +287,7 @@
                 "open_issues": 35,
                 "owner": "kwai",
                 "repo": "DouZero",
-                "stars": 4704,
+                "stars": 4703,
                 "topics": [
                   "doudizhu",
                   "game-ai",
@@ -419,7 +419,7 @@
                 "open_issues": 65,
                 "owner": "google-deepmind",
                 "repo": "pysc2",
-                "stars": 8341,
+                "stars": 8342,
                 "topics": [
                   "blizzard-api",
                   "deepmind",
@@ -631,7 +631,7 @@
                 "open_issues": 43,
                 "owner": "lihongxun945",
                 "repo": "gobang",
-                "stars": 1823,
+                "stars": 1824,
                 "topics": [
                   "ai",
                   "gobang",
@@ -773,7 +773,7 @@
                 "open_issues": 13,
                 "owner": "Equim-chan",
                 "repo": "Mortal",
-                "stars": 1629,
+                "stars": 1630,
                 "topics": [
                   "ai",
                   "deep-learning",
@@ -843,7 +843,7 @@
                 "open_issues": 35,
                 "owner": "kwai",
                 "repo": "DouZero",
-                "stars": 4704,
+                "stars": 4703,
                 "topics": [
                   "doudizhu",
                   "game-ai",
@@ -927,7 +927,7 @@
             "id": 80825974,
             "language": "JavaScript",
             "license": "MIT",
-            "last_commit": "2026-11-30T18:13:23Z",
+            "last_commit": "2026-12-02T01:34:22Z",
             "open_issues": 4,
             "owner": "tigerneil",
             "repo": "awesome-deep-rl",
@@ -983,7 +983,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-01T00:24:17.896Z",
+    "last_updated": "2026-12-02T09:29:46.784Z",
     "original_repository_info": {
       "archived": false,
       "description": "Awesome Game AI materials of Multi-Agent Reinforcement Learning",
@@ -995,7 +995,7 @@
       "open_issues": 8,
       "owner": "datamllab",
       "repo": "awesome-game-ai",
-      "stars": 988,
+      "stars": 990,
       "topics": [
         "ai",
         "awesome",
